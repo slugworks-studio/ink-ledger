@@ -1,0 +1,49 @@
+[Unit]
+Description=@NAME@
+# The app folder is on the data volume, which TOS mounts with this service.
+Wants=tnas-mntdata.service
+After=network.target tnas-mntdata.service
+StartLimitBurst=5
+StartLimitIntervalSec=60
+
+[Service]
+Type=simple
+User=@APP@
+# TOS gives every app account this main group. It creates no group of its own.
+Group=allusers
+WorkingDirectory=-/usr/local/@APP@
+# TOS may create the account only after the files are unpacked, so the folders
+# are made ready at each start. These lines are the only ones that run as root.
+ExecStartPre=+/bin/sh -ec 'cd /usr/local/@APP@; for d in data run; do [ ! -L $d ]; mkdir -p $d; done; chown @APP@:root data run; chmod 750 data; chmod 2710 run'
+# /var/api belongs to root, so the socket stays in the app folder and only a
+# link to it is placed there.
+ExecStartPre=+/bin/mkdir -p /var/api
+ExecStartPre=+/bin/ln -sfnT /usr/local/@APP@/run/app.sock /var/api/@APP@.sock
+ExecStart=/usr/local/@APP@/bin/@APP@
+ExecStopPost=+/bin/rm -f /var/api/@APP@.sock
+TimeoutStartSec=30
+TimeoutStopSec=10
+@CAPS@NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=-/usr/local/@APP@/data -/usr/local/@APP@/run
+PrivateDevices=true
+ProtectClock=true
+ProtectControlGroups=true
+ProtectHostname=true
+ProtectKernelLogs=true
+ProtectKernelModules=true
+ProtectKernelTunables=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+RestrictNamespaces=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallArchitectures=native
+UMask=0027
+MemoryMax=256M
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

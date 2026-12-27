@@ -1,0 +1,23 @@
+#!/bin/bash
+set -e
+
+APP=@APP@
+DIR=/usr/local/$APP
+
+if [ "$1" = "remove" ]; then
+    systemctl stop "$APP.service" 2>/dev/null || true
+    systemctl disable "$APP.service" 2>/dev/null || true
+    # TOS may take the link to the volume away before the next script runs, so
+    # everything the app has written goes now. An update never comes here.
+    if [ -d "$DIR" ]; then
+        cd -P "$DIR"
+        case "$PWD" in
+            "$DIR" | /Volume[0-9]*/@apps/"$APP")
+                rm -rf --one-file-system -- data run webui .webui ;;
+            *)
+                echo "$APP: unexpected app folder $PWD, nothing deleted" >&2 ;;
+        esac
+    fi
+fi
+
+exit 0

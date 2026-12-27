@@ -1,0 +1,31 @@
+name: Release
+
+# Started by hand on the Actions page. It tests and builds the version named in
+# app.json and publishes both packages as a release.
+on: workflow_dispatch
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.27.5"
+          cache: false
+      - name: Test
+        run: go vet ./... && go test ./...
+      - name: Build and check both packages
+        run: python3 build.py
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(python3 -c 'import json; print(json.load(open("app.json"))["version"])')
+          (cd dist && sha256sum *.deb > SHA256SUMS)
+          gh release create "v$version" dist/*.deb dist/SHA256SUMS \
+            --target "$GITHUB_SHA" --title "Ink Ledger $version" \
+            --notes "Pick ink-ledger_x86_64.deb for Intel and AMD, ink-ledger_aarch64.deb for ARM. Changes are listed in CHANGELOG.md."

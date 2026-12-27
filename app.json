@@ -1,0 +1,8 @@
+{"id": "ink-ledger", "name": "Ink Ledger", "version": "1.0.0", "category": ["Utilities"],
+ "summary": "Says when the ink, toner and parts of your printers will run out",
+ "about": ["Watches the network printers of a home or a small office over IPP and SNMP:",
+  "ink, toner, drums, waste boxes, paper trays, page counters and faults.", "",
+  "From real use it works out the day on which each supply will be empty, with",
+  "an honest range, and makes a shopping list by date. It counts cartridges,",
+  "pages and faults and works out what a printed page costs."],
+ "width": 1180, "height": 800, "capabilities": []}

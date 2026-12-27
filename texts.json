@@ -1,0 +1,132 @@
+{
+ "zh-cn": {
+  "name": "Ink Ledger",
+  "text": "关注家中或小型办公室的网络打印机，根据实际打印量告诉您墨水、碳粉、感光鼓或废粉盒将在哪一天用尽。记录页数、墨盒更换和故障，计算每页费用，并按日期列出采购清单。仅通过 IPP 和 SNMP 读取数据。",
+  "notice": "打印机须在同一网络中，并允许通过 IPP 或 SNMP 读取，几乎所有机型都支持。应用不发送邮件或推送，提示仅显示在其页面中。"
+ },
+ "zh-hk": {
+  "name": "Ink Ledger",
+  "text": "關注家中或小型辦公室的網絡打印機，根據實際列印量告訴您墨水、碳粉、感光鼓或廢粉盒將在哪一天用盡。記錄頁數、墨盒更換和故障，計算每頁費用，並按日期列出採購清單。只透過 IPP 和 SNMP 讀取資料。",
+  "notice": "打印機須在同一網絡中，並允許透過 IPP 或 SNMP 讀取，幾乎所有型號都支援。應用程式不會傳送電郵或推送，提示只顯示在其頁面中。"
+ },
+ "en-us": {
+  "name": "Ink Ledger",
+  "text": "Watches the network printers at home or in a small office and names the day on which ink, toner, drum or waste box will be used up, from what you really print. Counts pages, cartridges and faults, works out the cost of a page and makes a shopping list by date. Reads only, over IPP and SNMP.",
+  "notice": "The printer must be in the same network and allow reading over IPP or SNMP, which nearly all do. The app sends no e-mail and no push messages; notices appear inside its page."
+ },
+ "ko-kr": {
+  "name": "Ink Ledger",
+  "text": "집이나 작은 사무실의 네트워크 프린터를 지켜보다가, 실제로 인쇄한 양을 바탕으로 잉크, 토너, 드럼, 폐통을 언제 다 쓰는지 날짜로 알려 줍니다. 쪽수, 카트리지, 고장을 기록하고 한 쪽 값을 계산하며 날짜별 살 것 목록을 만듭니다. IPP와 SNMP로 읽기만 합니다.",
+  "notice": "프린터가 같은 네트워크에 있고 IPP나 SNMP 읽기를 허용해야 합니다. 거의 모든 프린터가 그렇습니다. 메일이나 푸시 알림은 보내지 않으며, 알림은 앱 화면에만 나옵니다."
+ },
+ "ja-jp": {
+  "name": "Ink Ledger",
+  "text": "家庭や小さな職場のネットワークプリンターを見守り、実際の印刷量からインク、トナー、ドラム、廃棄ボックスがなくなる日を知らせます。ページ数、カートリッジ、不具合を記録し、1ページの費用を計算し、日付順の買い物リストを作ります。IPPとSNMPで読み取るだけです。",
+  "notice": "プリンターが同じネットワークにあり、IPPまたはSNMPの読み取りを許可している必要があります。ほとんどの機種が対応しています。メールやプッシュ通知は送らず、お知らせはアプリの画面に表示します。"
+ },
+ "de-de": {
+  "name": "Ink Ledger",
+  "text": "Beobachtet Netzwerkdrucker zu Hause oder im kleinen Büro und nennt den Tag, an dem Tinte, Toner, Trommel oder Restbehälter am Ende sind, berechnet aus dem, was wirklich gedruckt wird. Zählt Seiten, Patronen und Störungen, rechnet den Preis je Seite aus und führt eine Einkaufsliste nach Datum. Liest nur, über IPP und SNMP.",
+  "notice": "Der Drucker muss im selben Netz sein und das Lesen über IPP oder SNMP erlauben, was fast alle tun. Die App sendet keine E-Mails und keine Push-Nachrichten; Hinweise stehen auf ihrer Seite."
+ },
+ "fr-fr": {
+  "name": "Ink Ledger",
+  "text": "Suit les imprimantes réseau d’un foyer ou d’un petit bureau et indique le jour où l’encre, le toner, le tambour ou le bac de récupération sera à bout, d’après vos impressions réelles. Compte les pages, les cartouches et les pannes, calcule le coût d’une page et dresse une liste d’achats par date. Lecture seule, par IPP et SNMP.",
+  "notice": "L’imprimante doit être sur le même réseau et autoriser la lecture par IPP ou SNMP, ce que presque toutes font. L’application n’envoie ni e-mail ni notification ; les avis s’affichent dans sa page."
+ },
+ "it-it": {
+  "name": "Ink Ledger",
+  "text": "Segue le stampanti di rete di casa o di un piccolo ufficio e indica il giorno in cui inchiostro, toner, tamburo o vaschetta di recupero saranno esauriti, in base a ciò che si stampa davvero. Conta pagine, cartucce e guasti, calcola il costo di una pagina e prepara una lista della spesa per data. Legge soltanto, tramite IPP e SNMP.",
+  "notice": "La stampante deve trovarsi nella stessa rete e consentire la lettura tramite IPP o SNMP, come quasi tutte. L’app non invia e-mail né notifiche; gli avvisi compaiono nella sua pagina."
+ },
+ "es-es": {
+  "name": "Ink Ledger",
+  "text": "Vigila las impresoras de red de casa o de una oficina pequeña y dice qué día se acabará la tinta, el tóner, el tambor o el depósito de residuos, según lo que se imprime de verdad. Cuenta páginas, cartuchos y fallos, calcula el coste por página y hace una lista de compras por fecha. Solo lee, por IPP y SNMP.",
+  "notice": "La impresora debe estar en la misma red y permitir la lectura por IPP o SNMP, como casi todas. La aplicación no envía correos ni notificaciones; los avisos aparecen en su página."
+ },
+ "hu-hu": {
+  "name": "Ink Ledger",
+  "text": "Figyeli az otthoni vagy kis irodai hálózati nyomtatókat, és a valódi nyomtatás alapján megmondja, melyik napon fogy ki a tinta, a toner, a dob vagy telik meg a hulladéktartály. Számolja az oldalakat, a patronokat és a hibákat, kiszámítja egy oldal árát, és dátum szerinti bevásárlólistát készít. Csak olvas, IPP és SNMP használatával.",
+  "notice": "A nyomtatónak ugyanazon a hálózaton kell lennie, és engedélyeznie kell az olvasást IPP vagy SNMP használatával; szinte mindegyik ilyen. Az alkalmazás nem küld e-mailt vagy értesítést, a jelzések a saját oldalán láthatók."
+ },
+ "pl-pl": {
+  "name": "Ink Ledger",
+  "text": "Obserwuje drukarki sieciowe w domu lub małym biurze i podaje dzień, w którym skończy się tusz, toner, bęben lub pojemnik na odpady, na podstawie rzeczywistego drukowania. Liczy strony, wkłady i usterki, oblicza koszt strony i układa listę zakupów według dat. Tylko odczytuje dane przez IPP i SNMP.",
+  "notice": "Drukarka musi być w tej samej sieci i pozwalać na odczyt przez IPP lub SNMP, co umożliwiają prawie wszystkie. Aplikacja nie wysyła e-maili ani powiadomień; komunikaty są na jej stronie."
+ },
+ "tr-tr": {
+  "name": "Ink Ledger",
+  "text": "Evdeki veya küçük bir ofisteki ağ yazıcılarını izler ve gerçek baskınıza göre mürekkebin, tonerin, tamburun ya da atık kutusunun hangi gün biteceğini söyler. Sayfaları, kartuşları ve arızaları sayar, bir sayfanın maliyetini hesaplar ve tarihe göre alışveriş listesi hazırlar. IPP ve SNMP ile yalnızca okur.",
+  "notice": "Yazıcı aynı ağda olmalı ve IPP ya da SNMP ile okumaya izin vermelidir; neredeyse hepsi izin verir. Uygulama e-posta veya bildirim göndermez; uyarılar kendi sayfasında görünür."
+ },
+ "ru-ru": {
+  "name": "Ink Ledger",
+  "text": "Следит за сетевыми принтерами дома или в небольшом офисе и называет день, когда закончатся чернила, тонер, барабан или заполнится ёмкость для отходов, исходя из реальной печати. Считает страницы, картриджи и неисправности, вычисляет цену страницы и составляет список покупок по датам. Только читает данные по IPP и SNMP.",
+  "notice": "Принтер должен быть в той же сети и разрешать чтение по IPP или SNMP, что умеют почти все. Приложение не отправляет писем и уведомлений; сообщения видны на его странице."
+ },
+ "pt-pt": {
+  "name": "Ink Ledger",
+  "text": "Acompanha as impressoras de rede de casa ou de um pequeno escritório e diz o dia em que a tinta, o toner, o tambor ou o depósito de resíduos chega ao fim, com base no que realmente se imprime. Conta páginas, cartuchos e avarias, calcula o custo por página e faz uma lista de compras por data. Só lê, por IPP e SNMP.",
+  "notice": "A impressora tem de estar na mesma rede e permitir a leitura por IPP ou SNMP, como quase todas. A aplicação não envia e-mails nem notificações; os avisos aparecem na sua página."
+ },
+ "cs-cz": {
+  "name": "Ink Ledger",
+  "text": "Sleduje síťové tiskárny doma nebo v malé kanceláři a řekne, který den dojde inkoust, toner, válec nebo odpadní nádobka, podle toho, co skutečně tisknete. Počítá stránky, kazety a poruchy, zjistí cenu stránky a sestaví nákupní seznam podle data. Pouze čte přes IPP a SNMP.",
+  "notice": "Tiskárna musí být ve stejné síti a povolovat čtení přes IPP nebo SNMP, což umí téměř všechny. Aplikace neposílá e-maily ani oznámení; upozornění jsou na její stránce."
+ },
+ "da-dk": {
+  "name": "Ink Ledger",
+  "text": "Holder øje med netværksprintere hjemme eller på et lille kontor og nævner den dag, hvor blæk, toner, tromle eller affaldsbeholder er brugt op, ud fra det du faktisk udskriver. Tæller sider, patroner og fejl, regner prisen pr. side ud og laver en indkøbsliste efter dato. Læser kun, via IPP og SNMP.",
+  "notice": "Printeren skal være på samme netværk og tillade læsning via IPP eller SNMP, hvilket næsten alle gør. Appen sender hverken e-mail eller push; beskeder står på dens side."
+ },
+ "nl-nl": {
+  "name": "Ink Ledger",
+  "text": "Volgt de netwerkprinters thuis of in een klein kantoor en noemt de dag waarop inkt, toner, drum of afvalbak op is, berekend uit wat er echt wordt geprint. Telt pagina’s, cartridges en storingen, berekent de prijs per pagina en maakt een boodschappenlijst op datum. Leest alleen, via IPP en SNMP.",
+  "notice": "De printer moet in hetzelfde netwerk staan en lezen via IPP of SNMP toestaan, wat bijna alle doen. De app stuurt geen e-mail of pushberichten; meldingen staan op de eigen pagina."
+ },
+ "nb-no": {
+  "name": "Ink Ledger",
+  "text": "Følger med på nettverksskrivere hjemme eller på et lite kontor og sier hvilken dag blekk, toner, trommel eller avfallsbeholder er brukt opp, ut fra det du faktisk skriver ut. Teller sider, patroner og feil, regner ut prisen per side og lager en handleliste etter dato. Leser bare, via IPP og SNMP.",
+  "notice": "Skriveren må være i samme nettverk og tillate lesing via IPP eller SNMP, noe nesten alle gjør. Appen sender ikke e-post eller varsler; meldinger vises på siden."
+ },
+ "sv-se": {
+  "name": "Ink Ledger",
+  "text": "Håller koll på nätverksskrivare hemma eller på ett litet kontor och anger vilken dag bläck, toner, trumma eller spillbehållare är slut, utifrån vad du verkligen skriver ut. Räknar sidor, patroner och fel, räknar ut priset per sida och gör en inköpslista efter datum. Läser bara, via IPP och SNMP.",
+  "notice": "Skrivaren måste finnas i samma nätverk och tillåta läsning via IPP eller SNMP, vilket nästan alla gör. Appen skickar varken e-post eller notiser; meddelanden visas på dess sida."
+ },
+ "el-gr": {
+  "name": "Ink Ledger",
+  "text": "Παρακολουθεί τους εκτυπωτές δικτύου στο σπίτι ή σε μικρό γραφείο και λέει ποια μέρα θα τελειώσει το μελάνι, το τόνερ, το τύμπανο ή θα γεμίσει το δοχείο αποβλήτων, με βάση όσα πραγματικά εκτυπώνετε. Μετρά σελίδες, δοχεία και βλάβες, υπολογίζει το κόστος της σελίδας και φτιάχνει λίστα αγορών ανά ημερομηνία. Μόνο διαβάζει, μέσω IPP και SNMP.",
+  "notice": "Ο εκτυπωτής πρέπει να είναι στο ίδιο δίκτυο και να επιτρέπει ανάγνωση μέσω IPP ή SNMP, όπως σχεδόν όλοι. Η εφαρμογή δεν στέλνει e-mail ή ειδοποιήσεις· οι ενδείξεις εμφανίζονται στη σελίδα της."
+ },
+ "ro-ro": {
+  "name": "Ink Ledger",
+  "text": "Urmărește imprimantele din rețeaua casei sau a unui birou mic și spune ziua în care se termină cerneala, tonerul, cilindrul sau se umple recipientul rezidual, după ce tipăriți cu adevărat. Numără paginile, cartușele și defecțiunile, calculează costul unei pagini și face o listă de cumpărături după dată. Doar citește, prin IPP și SNMP.",
+  "notice": "Imprimanta trebuie să fie în aceeași rețea și să permită citirea prin IPP sau SNMP, cum fac aproape toate. Aplicația nu trimite e-mailuri sau notificări; avizele apar în pagina ei."
+ },
+ "th-th": {
+  "name": "Ink Ledger",
+  "text": "เฝ้าดูเครื่องพิมพ์ในเครือข่ายที่บ้านหรือสำนักงานขนาดเล็ก แล้วบอกวันที่หมึก โทนเนอร์ ดรัม หรือกล่องเก็บหมึกเสียจะหมดอายุการใช้งาน โดยคำนวณจากปริมาณที่พิมพ์จริง นับจำนวนหน้า ตลับ และความขัดข้อง คำนวณค่าใช้จ่ายต่อหน้า และทำรายการซื้อของตามวันที่ อ่านข้อมูลผ่าน IPP และ SNMP เท่านั้น",
+  "notice": "เครื่องพิมพ์ต้องอยู่ในเครือข่ายเดียวกันและอนุญาตให้อ่านผ่าน IPP หรือ SNMP ซึ่งเกือบทุกรุ่นรองรับ แอปไม่ส่งอีเมลหรือการแจ้งเตือน ข้อความจะแสดงในหน้าของแอปเท่านั้น"
+ },
+ "vi-vn": {
+  "name": "Ink Ledger",
+  "text": "Theo dõi máy in mạng ở nhà hoặc văn phòng nhỏ và cho biết ngày mực, bột mực, trống hoặc hộp mực thải sẽ hết, dựa trên lượng in thực tế. Đếm số trang, hộp mực và sự cố, tính chi phí mỗi trang và lập danh sách mua sắm theo ngày. Chỉ đọc dữ liệu qua IPP và SNMP.",
+  "notice": "Máy in phải ở cùng mạng và cho phép đọc qua IPP hoặc SNMP, hầu hết đều hỗ trợ. Ứng dụng không gửi e-mail hay thông báo đẩy; lời nhắc hiện trong trang của ứng dụng."
+ },
+ "id-id": {
+  "name": "Ink Ledger",
+  "text": "Memantau printer jaringan di rumah atau kantor kecil dan menyebutkan hari tinta, toner, drum, atau kotak limbah akan habis, berdasarkan pencetakan yang sebenarnya. Menghitung halaman, kartrid, dan gangguan, menghitung biaya per halaman, dan membuat daftar belanja menurut tanggal. Hanya membaca melalui IPP dan SNMP.",
+  "notice": "Printer harus berada di jaringan yang sama dan mengizinkan pembacaan lewat IPP atau SNMP, seperti hampir semua printer. Aplikasi tidak mengirim e-mail atau notifikasi; pemberitahuan tampil di halamannya."
+ },
+ "ar-sa": {
+  "name": "Ink Ledger",
+  "text": "يراقب طابعات الشبكة في المنزل أو المكتب الصغير ويحدد اليوم الذي سينفد فيه الحبر أو مسحوق الحبر أو الأسطوانة أو يمتلئ صندوق النفايات، اعتمادًا على ما تطبعه فعلًا. يعد الصفحات والخراطيش والأعطال، ويحسب تكلفة الصفحة، وينشئ قائمة مشتريات حسب التاريخ. يقرأ البيانات فقط عبر IPP وSNMP.",
+  "notice": "يجب أن تكون الطابعة في الشبكة نفسها وأن تسمح بالقراءة عبر IPP أو SNMP، ومعظم الطابعات تسمح بذلك. لا يرسل التطبيق بريدًا أو إشعارات؛ تظهر التنبيهات في صفحته."
+ },
+ "he-il": {
+  "name": "Ink Ledger",
+  "text": "עוקב אחר מדפסות הרשת בבית או במשרד קטן ומציין את היום שבו ייגמרו הדיו, הטונר, התוף או יתמלא מכל הפסולת, לפי מה שמודפס באמת. סופר עמודים, מחסניות ותקלות, מחשב את המחיר לעמוד ומכין רשימת קניות לפי תאריך. קורא בלבד, דרך IPP ו-SNMP.",
+  "notice": "המדפסת צריכה להיות באותה רשת ולאפשר קריאה דרך IPP או SNMP, כמו כמעט כולן. האפליקציה אינה שולחת דואר או התראות; ההודעות מופיעות בדף שלה."
+ }
+}

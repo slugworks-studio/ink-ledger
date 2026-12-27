@@ -1,0 +1,12 @@
+#!/bin/bash
+set -e
+
+APP=@APP@
+
+if [ "$1" = "remove" ] || [ "$1" = "purge" ]; then
+    rm -f "/etc/systemd/system/$APP.service" "/var/api/$APP.sock"
+    systemctl daemon-reload 2>/dev/null || true
+    systemctl reset-failed "$APP.service" 2>/dev/null || true
+fi
+
+exit 0

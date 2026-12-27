@@ -1,0 +1,28 @@
+#!/bin/bash
+set -e
+
+APP=@APP@
+DIR=/usr/local/$APP
+
+if [ "$1" = "configure" ]; then
+    # TOS unpacks the page only on the first installation, so an update does it
+    # here. The old page stays until the new one is complete.
+    rm -rf "$DIR/.webui"
+    mkdir "$DIR/.webui"
+    tar -xjf "$DIR/webui.bz2" --no-same-owner -C "$DIR/.webui"
+    chmod 755 "$DIR/.webui"
+    rm -rf "$DIR/webui"
+    mv "$DIR/.webui" "$DIR/webui"
+
+    # The app folder is on a volume that is mounted late in the start-up. A unit
+    # that is only a link into it is missing when systemd looks for it, and the
+    # app would stay off after every restart. This copy is on the system disk.
+    rm -f "/etc/systemd/system/$APP.service"
+    install -m 0644 "$DIR/init.d/$APP.service" "/etc/systemd/system/$APP.service"
+    systemctl daemon-reload || true
+    systemctl enable "$APP.service" 2>/dev/null || true
+    # Fails when TOS has not created the account yet. TOS starts the app then.
+    systemctl restart "$APP.service" 2>/dev/null || true
+fi
+
+exit 0

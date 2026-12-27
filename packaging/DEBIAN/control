@@ -1,0 +1,11 @@
+Package: @APP@
+Version: @VERSION@
+Architecture: @ARCH@
+Section: utils
+Priority: optional
+Installed-Size: @SIZE@
+Maintainer: @PUBLISHER@ <@CONTACT@>
+Homepage: @REPOSITORY@
+Depends: systemd, bzip2
+Description: @SUMMARY@
+@ABOUT@
