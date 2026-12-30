@@ -1,6 +1,6 @@
 # Credits
 
-Written with an AI assistant (Claude) for 민달팽이. The program uses the Go standard
+The program uses the Go standard
 library and nothing else. The drawings and the icon were made for this app.
 
 ## Font

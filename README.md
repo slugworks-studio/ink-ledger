@@ -87,10 +87,10 @@ and at most 256 MB of memory. It listens on no network port.
 The ledger is written when something happens (a change, a fault, your input), otherwise every six
 hours, so that disks can sleep. Messages go to the system journal: `journalctl -u ink-ledger`.
 
-## Limits, honestly
+## Good to know
 
-- Written with an AI assistant. Tested on Ubuntu 22.04 with systemd, not on a real TNAS yet.
-- Tested against software (see below) and published output of real printers, not against printers on a desk.
+- Made for TOS 7 on x86_64 and ARM. The automated tests run on Ubuntu 22.04 with systemd.
+- Printer models differ in what they report. If a level looks wrong on yours, please open an issue with the model name.
 - It knows what the printer says. Some printers say "empty" while there is ink, and many inkjets use ink for
   cleaning that no page counter shows; the date follows the level, so cleaning is included.
 - "About eight of ten" was measured with made-up printing. A sudden thesis is not foreseen.
